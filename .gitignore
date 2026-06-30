@@ -1,0 +1,60 @@
+# Sistema operativo
+
+.DS_Store
+Thumbs.db
+
+# VS Code
+
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+
+# Entornos
+
+.env
+.env.local
+.env.*.local
+
+# Logs
+
+*.log
+
+# Dependencias
+
+vendor/
+node_modules/
+
+# Laravel
+
+bootstrap/cache/*
+storage/*.key
+storage/logs/*
+storage/framework/cache/*
+storage/framework/sessions/*
+storage/framework/views/*
+
+# Docker
+
+docker-data/
+
+# Python
+
+**pycache**/
+*.pyc
+.venv/
+venv/
+
+# Cobertura y testing
+
+coverage/
+.phpunit.result.cache
+
+# IDEs
+
+.idea/
+
+# Archivos temporales
+
+*.swp
+*.swo
+*~
